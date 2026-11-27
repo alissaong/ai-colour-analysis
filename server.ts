@@ -30,7 +30,7 @@ async function startServer() {
   };
 
   // Search Engine & Monetization Files
-  const siteUrl = process.env.SITE_URL || "https://ai-colour-analysis.vercel.app";
+  const siteUrl = process.env.SITE_URL || "https://www.hueaicolorseason.com";
 
   app.get("/ads.txt", (req, res) => {
     res.type("text/plain");

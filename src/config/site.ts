@@ -1,7 +1,7 @@
 // Central Site and SEO Configuration
 export const SITE_CONFIG = {
   name: 'HueAI',
-  domain: process.env.SITE_URL || 'https://ai-colour-analysis.vercel.app',
+  domain: process.env.SITE_URL || 'https://www.hueaicolorseason.com',
   title: 'AI Colour Analysis | Discover Your Personal Colour Season | HueAI',
   description:
     'Discover your personal colour season with AI-powered colour analysis. Upload a photo or selfie to find the 12-season color palette that complements your natural features.',
@@ -17,6 +17,6 @@ export const SITE_CONFIG = {
     'virtual colour drapes',
     'HueAI',
   ],
-  ogImage: 'https://ai-colour-analysis.vercel.app/og-image.jpg',
+  ogImage: 'https://www.hueaicolorseason.com/og-image.jpg',
   author: 'HueAI',
 };

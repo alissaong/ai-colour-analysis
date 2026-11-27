@@ -7,7 +7,7 @@ interface LegalPagesProps {
 }
 
 const CONTACT_EMAIL = 'alissaosq@gmail.com';
-const SITE_URL = 'https://ai-colour-analysis.vercel.app';
+const SITE_URL = 'https://www.hueaicolorseason.com';
 const LAST_UPDATED = 'November 27, 2026';
 
 export const LegalPages: React.FC<LegalPagesProps> = ({ page, onNavigate }) => {
