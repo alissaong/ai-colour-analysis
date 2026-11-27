@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { TabType, SamplePhoto } from '../types';
-import { AdSenseBanner } from './AdSenseBanner';
 import { SEASON_GROUPS, SEASONAL_PALETTES } from '../data/seasonalPalettes';
 
 interface HomeScreenProps {
@@ -59,11 +58,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
         </div>
       </header>
-
-      {/* Google AdSense Banner */}
-      <div className="max-w-3xl mx-auto px-6 mb-8">
-        <AdSenseBanner slotId="8827163821" className="bg-white/60 p-2 rounded-xl border border-[#ede0ff]" />
-      </div>
 
       {/* How it Works Section */}
       <section className="py-8 px-6 w-full max-w-lg mx-auto">

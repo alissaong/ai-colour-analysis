@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 
 interface AdSenseBannerProps {
   slotId?: string;
@@ -13,23 +13,28 @@ declare global {
 }
 
 export const AdSenseBanner: React.FC<AdSenseBannerProps> = ({
-  slotId = '1234567890',
+  slotId = '8827163821',
   format = 'auto',
   className = '',
 }) => {
+  const hasPushedRef = useRef(false);
+
   useEffect(() => {
+    if (hasPushedRef.current) return;
+
     const timer = setTimeout(() => {
       try {
-        if (typeof window !== 'undefined' && Array.isArray(window.adsbygoogle)) {
-          window.adsbygoogle.push({});
+        if (typeof window !== 'undefined' && !hasPushedRef.current) {
+          hasPushedRef.current = true;
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
         }
       } catch (err) {
         console.warn('AdSense push handled:', err);
       }
-    }, 200);
+    }, 150);
 
     return () => clearTimeout(timer);
-  }, []);
+  }, [slotId]);
 
   return (
     <div className={`my-6 text-center overflow-hidden ${className}`}>

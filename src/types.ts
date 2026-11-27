@@ -1,4 +1,4 @@
-export type TabType = 'home' | 'aitool' | 'results';
+export type TabType = 'home' | 'aitool' | 'results' | 'privacy' | 'terms' | 'about' | 'contact';
 
 export interface ColorSwatch {
   name: string;
